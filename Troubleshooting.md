@@ -37,4 +37,5 @@ letsencrypt logs reveal interesting information with regards with this specific 
 
 #### Possible remediations
 
-In that particular case, an attempte to retrieve data with a cURL request on `https://dns.api.gandi.net:443/api/v5/domains/io` shows that API Key was rotated and the configuration file under `/etc/gandi.ini` was not updated with the new key.
+In that particular case, an attempte to retrieve data with a cURL request on `https://dns.api.gandi.net:443/api/v5/domains/io` shows that API Key was rotated and the configuration file under `/etc/gandi.ini` was not updated with the new key.<br />
+The logs also show that requests fail with HTTP Status Code 401 / Unauthorized.
